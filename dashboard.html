@@ -778,7 +778,72 @@
                 gap: 1.5rem;
             }
         }
+
+        /* RTL overrides for Dashboard layout */
+        [dir="rtl"] .sidebar {
+            left: auto !important;
+            right: 0 !important;
+            border-right: none !important;
+            border-left: 1px solid var(--border-color) !important;
+        }
+
+        @media (min-width: 1024px) {
+            [dir="rtl"] .sidebar {
+                border-left: 3px solid var(--border-color) !important;
+            }
+        }
+
+        [dir="rtl"] .main-content {
+            margin-left: 0 !important;
+            margin-right: var(--sidebar-width) !important;
+            max-width: calc(100vw - var(--sidebar-width)) !important;
+        }
+
+        [dir="rtl"] .topbar-right {
+            margin-left: 0 !important;
+            margin-right: auto !important;
+        }
+
+        @media (max-width: 1023px) {
+            [dir="rtl"] .sidebar {
+                transform: translateX(100%) !important;
+            }
+
+            [dir="rtl"] .sidebar.show {
+                transform: translateX(0) !important;
+            }
+
+            [dir="rtl"] .main-content {
+                margin-right: 0 !important;
+                max-width: 100vw !important;
+            }
+            
+            [dir="rtl"] .topbar {
+                left: auto !important;
+                right: 0 !important;
+            }
+        }
+
+        /* Fix English texts (like Welcome Header) alignments and layout punctuation in RTL */
+        [dir="rtl"] .dashboard-header h1,
+        [dir="rtl"] .dashboard-header p,
+        [dir="rtl"] .topbar h1,
+        [dir="rtl"] .topbar p {
+            direction: ltr !important;
+            text-align: right !important;
+        }
     </style>
+    <script>
+        // Apply theme and direction immediately to prevent flash
+        const savedThemeInit = localStorage.getItem('theme');
+        if (savedThemeInit) {
+            document.documentElement.setAttribute('data-theme', savedThemeInit);
+        }
+        const savedDirInit = localStorage.getItem('dir');
+        if (savedDirInit) {
+            document.documentElement.setAttribute('dir', savedDirInit);
+        }
+    </script>
 </head>
 
 <body data-theme="light">
@@ -1353,7 +1418,55 @@
     </div>
 
     <script>
+        // Initialize Theme on load
+        const savedTheme = localStorage.getItem('theme');
+        const body = document.body;
+        if (savedTheme) {
+            body.setAttribute('data-theme', savedTheme);
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            document.querySelectorAll('.theme-toggle i').forEach(icon => {
+                icon.setAttribute('data-lucide', savedTheme === 'dark' ? 'sun' : 'moon');
+            });
+        }
+
+        // Initialize RTL on load
+        const savedDir = localStorage.getItem('dir');
+        const htmlRoot = document.documentElement;
+        if (savedDir) {
+            htmlRoot.setAttribute('dir', savedDir);
+        }
+
         lucide.createIcons();
+
+        // Theme Toggle Event Listeners
+        const themeToggles = document.querySelectorAll('.theme-toggle');
+        themeToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const isDark = body.getAttribute('data-theme') === 'dark';
+                const newTheme = isDark ? 'light' : 'dark';
+                body.setAttribute('data-theme', newTheme);
+                document.documentElement.setAttribute('data-theme', newTheme);
+                
+                // Update all theme icons
+                document.querySelectorAll('.theme-toggle i').forEach(icon => {
+                    icon.setAttribute('data-lucide', isDark ? 'moon' : 'sun');
+                });
+                
+                lucide.createIcons();
+                localStorage.setItem('theme', newTheme);
+            });
+        });
+
+        // RTL Toggle Event Listeners
+        const rtlToggles = document.querySelectorAll('.rtl-toggle');
+        rtlToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const currentDir = htmlRoot.getAttribute('dir');
+                const newDir = currentDir === 'ltr' ? 'rtl' : 'ltr';
+                htmlRoot.setAttribute('dir', newDir);
+                localStorage.setItem('dir', newDir);
+            });
+        });
 
         // Sidebar Toggle logic
         const sidebar = document.getElementById('dashboard-sidebar');
