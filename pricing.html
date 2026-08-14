@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans | ShipSync</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231b4332%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M12 2l-7 7h4l-5 5h6l-4 4h10l-4-4h6l-5-5h4l-7-7z%22/><path d=%22M12 18v4%22/></svg>">
+    <link rel="icon" type="image/x-icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23f59e0b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%221%22 y=%223%22 width=%2215%22 height=%2213%22 rx=%222%22 ry=%222%22/><polygon points=%2216 8 20 8 23 11 23 16 16 16 16 8%22/><circle cx=%225.5%22 cy=%2218.5%22 r=%222.5%22/><circle cx=%2218.5%22 cy=%2218.5%22 r=%222.5%22/></svg>">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <!-- Lucide Icons -->
@@ -19,6 +23,7 @@
             transform: scale(1.05);
             z-index: 10;
         }
+
         .pricing-card.popular::before {
             content: "MOST POPULAR";
             position: absolute;
@@ -32,13 +37,18 @@
             font-size: 0.8rem;
             font-weight: 700;
         }
+
         .price {
             font-size: 3rem;
             font-weight: 800;
             margin: 1.5rem 0;
             color: var(--primary-color);
         }
-        [data-theme="dark"] .price { color: var(--secondary-color); }
+
+        [data-theme="dark"] .price {
+            color: var(--secondary-color);
+        }
+
         .pricing-features {
             list-style: none;
             margin-bottom: 2rem;
@@ -56,6 +66,7 @@
             overflow: hidden;
             transition: var(--transition);
         }
+
         .faq-question {
             padding: 1.5rem 2rem;
             display: flex;
@@ -65,7 +76,11 @@
             font-weight: 700;
             color: var(--primary-color);
         }
-        [data-theme="dark"] .faq-question { color: var(--secondary-color); }
+
+        [data-theme="dark"] .faq-question {
+            color: var(--secondary-color);
+        }
+
         .faq-answer {
             padding: 0 2rem;
             max-height: 0;
@@ -74,15 +89,18 @@
             color: var(--text-secondary);
             line-height: 1.6;
         }
+
         .faq-item.active .faq-answer {
             padding: 0 2rem 1.5rem;
             max-height: 200px;
         }
+
         .faq-item.active .faq-question i {
             transform: rotate(180deg);
         }
     </style>
 </head>
+
 <body data-theme="light">
 
     <!-- Header -->
@@ -92,14 +110,14 @@
                 <i data-lucide="truck"></i>
                 <span>ShipSync</span>
             </a>
-            
+
             <div class="nav-links">
                 <a href="index.html">Home</a>
                 <a href="home2.html">Home 2</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Features</a>
                 <a href="pricing.html" class="active">Pricing</a>
-                <a href="tracking.html">Track Order</a>
+
                 <a href="contact.html">Support</a>
                 <a href="dashboard.html">Dashboard</a>
 
@@ -134,17 +152,21 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="hero-section" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');">
+    <section class="hero-section"
+        style="background-image: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
         <div class="container">
-            <h1>Straightforward Research Packages</h1>
-            <p>Choose the depth of discovery that suits your family heritage goals. We offer transparent pricing for professional archival work.</p>
+            <h1>Transparent Shipping Rates, Zero Hidden Fees</h1>
+            <p>Choose the plan that fits your shipping volume. From startups to enterprise sellers, we offer competitive
+                rates with India's best courier partners.</p>
             <div class="btn-group-mobile" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="contact.html" class="btn btn-secondary">Get a Quote</a>
-                <a href="#pricing-grid" class="btn btn-primary" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);">Compare Plans</a>
+                <a href="contact.html" class="btn btn-secondary">Get a Custom Quote</a>
+                <a href="#pricing-grid" class="btn btn-primary"
+                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3);">Compare
+                    Plans</a>
             </div>
         </div>
     </section>
-            
+
     <section id="pricing-grid">
         <div class="container">
             <!-- Pricing Grid (Step 13) -->
@@ -158,9 +180,10 @@
                         <li>Source Document Scans</li>
                         <li>15 Pages Report</li>
                     </ul>
-                    <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">Start Discovery</a>
+                    <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">Start
+                        Discovery</a>
                 </div>
-                
+
                 <div class="card pricing-card popular">
                     <h3>Heritage Seeker</h3>
                     <div class="price">$749</div>
@@ -170,9 +193,10 @@
                         <li>DNA Results Analysis</li>
                         <li>40 Pages Heirloom Book</li>
                     </ul>
-                    <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Start Discovery</a>
+                    <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">Start
+                        Discovery</a>
                 </div>
-                
+
                 <div class="card pricing-card">
                     <h3>Legacy Professional</h3>
                     <div class="price">$1,499</div>
@@ -182,7 +206,8 @@
                         <li>Private Researcher Consults</li>
                         <li>Hand-Bound Legacy Volume</li>
                     </ul>
-                    <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">Start Discovery</a>
+                    <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">Start
+                        Discovery</a>
                 </div>
             </div>
         </div>
@@ -194,7 +219,7 @@
                 <h2 style="font-size: 2.5rem;">Discovery <span style="color: var(--secondary-color);">FAQs</span></h2>
                 <p>Common questions about our professional research process.</p>
             </div>
-            
+
             <div style="max-width: 800px; margin: 0 auto;">
                 <div class="faq-item">
                     <div class="faq-question">
@@ -202,41 +227,48 @@
                         <i data-lucide="chevron-down"></i>
                     </div>
                     <div class="faq-answer">
-                        <p>Basic packages typically take 4-6 weeks, while our Legacy Professional plan can span 3-6 months depending on the complexity and archival accessibility of your unique family history.</p>
+                        <p>Basic packages typically take 4-6 weeks, while our Legacy Professional plan can span 3-6
+                            months depending on the complexity and archival accessibility of your unique family history.
+                        </p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item">
                     <div class="faq-question">
                         <span>Do you guarantee 100% accuracy in your findings?</span>
                         <i data-lucide="chevron-down"></i>
                     </div>
                     <div class="faq-answer">
-                        <p>We adhere to the Genealogical Proof Standard (GPS). Every finding is backed by cited primary sources. If a connection cannot be proven beyond reasonable doubt, we state it clearly as a lead rather than a fact.</p>
+                        <div class="faq-answer">
+                            <p>We adhere to the highest industry SLA standards. Every delivery milestone is backed by
+                                real-time GPS scans. If any weight discrepancy or delay occurs, we flag it immediately
+                                for automated resolution.</p>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Can you investigate records in non-English speaking countries?</span>
-                        <i data-lucide="chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Yes. Our global team has specialists fluent in over 12 languages and expert knowledge of international archival systems in Europe, Asia, and the Americas.</p>
-                    </div>
-                </div>
 
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>What happens if no records are found?</span>
-                        <i data-lucide="chevron-down"></i>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can you deliver packages to remote locations?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes. Our aggregated network covers over 29,000+ pin codes in India, including regional
+                                cities, tier-2/3 towns, and remote locations.</p>
+                        </div>
                     </div>
-                    <div class="faq-answer">
-                        <p>While rare, "brick walls" do exist. In such cases, we provide a detailed 'Negative Search' report showing every archive consulted, which is invaluable for future research attempts.</p>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What happens if a package is lost or damaged?</span>
+                            <i data-lucide="chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>All shipments are covered by our standard transit insurance options. You can easily
+                                initiate claims directly through the ShipSync dashboard.</p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
     </section>
 
     <!-- Footer -->
@@ -248,26 +280,31 @@
                         <i data-lucide="truck"></i>
                         <span>ShipSync</span>
                     </a>
-                    <p>Making logistics professional, accessible, and fascinating for everyone.</p>
+                    <p>Streamlining e-commerce fulfillment with intelligent rate comparison, unified tracking, and
+                        reliable courier aggregation.</p>
                     <div class="footer-social">
                         <a href="#" class="social-link social-fb" aria-label="Facebook">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-tw" aria-label="X">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.292 19.49h2.039L6.486 3.24H4.298l13.311 17.403z"/>
+                                <path
+                                    d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.292 19.49h2.039L6.486 3.24H4.298l13.311 17.403z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-ig" aria-label="Instagram">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.014 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.014 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.645-1.44-1.44s.645-1.44 1.44-1.44c.794 0 1.44.645 1.44 1.44z"/>
+                                <path
+                                    d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.014 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.014 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.645-1.44-1.44s.645-1.44 1.44-1.44c.794 0 1.44.645 1.44 1.44z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-ln" aria-label="LinkedIn">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
                             </svg>
                         </a>
                     </div>
@@ -292,9 +329,11 @@
                         </li>
                         <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">ShipSync Blog</a>
                         </li>
-                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Archive Access</a>
+                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">API
+                                Documentation</a>
                         </li>
-                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Client Support</a>
+                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Customer
+                                Support</a>
                         </li>
                     </ul>
                 </div>
@@ -302,33 +341,32 @@
                     <h4>Contact</h4>
                     <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i data-lucide="mail"></i>
-                            info@ShipSync.com</li>
+                            support@ShipSync.com</li>
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i
-                                data-lucide="phone"></i> +1 (800) ROOTS-4U</li>
+                                data-lucide="phone"></i> +1 (800) 555-0199</li>
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i
                                 data-lucide="map-pin"></i> 123 Logistics Lane, Boston, MA</li>
                     </ul>
                 </div>
             </div>
             <div style="border-top: 1px solid var(--border-color); padding-top: 2rem; text-align: center;">
-                <p>&copy; 2026 ShipSync ShipSync Services. All rights reserved.</p>
+                <p>&copy; 2026 ShipSync Services. All rights reserved.</p>
             </div>
         </div>
-    </footer>
 
-    <!-- Scripts -->
-    <script src="js/main.js"></script>
-    <script>
-        lucide.createIcons();
+        <!-- Scripts -->
+        <script src="js/main.js"></script>
+        <script>
+            lucide.createIcons();
 
-        // FAQ Toggle Logic
-        document.querySelectorAll('.faq-question').forEach(question => {
-            question.addEventListener('click', () => {
-                const item = question.parentElement;
-                item.classList.toggle('active');
+            // FAQ Toggle Logic
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.addEventListener('click', () => {
+                    const item = question.parentElement;
+                    item.classList.toggle('active');
+                });
             });
-        });
-    </script>
+        </script>
 </body>
-</html>
 
+</html>

@@ -6,38 +6,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShipSync | Courier Aggregator</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231b4332%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M12 2l-7 7h4l-5 5h6l-4 4h10l-4-4h6l-5-5h4l-7-7z%22/><path d=%22M12 18v4%22/></svg>">
+    <link rel="icon" type="image/x-icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23f59e0b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%221%22 y=%223%22 width=%2215%22 height=%2213%22 rx=%222%22 ry=%222%22/><polygon points=%2216 8 20 8 23 11 23 16 16 16 16 8%22/><circle cx=%225.5%22 cy=%2218.5%22 r=%222.5%22/><circle cx=%2218.5%22 cy=%2218.5%22 r=%222.5%22/></svg>">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
-<style>
-/* Micro-animations and premium UI touches */
-.reveal-card {
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-}
-.reveal-card:hover {
-    transform: translateY(-12px) scale(1.02) !important;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
-    border-color: var(--secondary-color) !important;
-    z-index: 10;
-}
-.hero-content h1 {
-    animation: fadeInUp 1s ease-out forwards;
-}
-.hero-content p {
-    animation: fadeInUp 1s ease-out 0.2s forwards;
-    opacity: 0;
-}
-.btn-primary {
-    animation: fadeInUp 1s ease-out 0.4s forwards;
-    opacity: 0;
-}
-</style>
+    <style>
+        /* Micro-animations and premium UI touches */
+        .reveal-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .reveal-card:hover {
+            transform: translateY(-12px) scale(1.02) !important;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4) !important;
+            border-color: var(--secondary-color) !important;
+            z-index: 10;
+        }
+
+        .hero-content h1 {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        .hero-content p {
+            animation: fadeInUp 1s ease-out 0.2s forwards;
+            opacity: 0;
+        }
+
+        .btn-primary {
+            animation: fadeInUp 1s ease-out 0.4s forwards;
+            opacity: 0;
+        }
+    </style>
 </head>
 
 
@@ -57,7 +64,7 @@
                 <a href="about.html">About</a>
                 <a href="services.html">Features</a>
                 <a href="pricing.html">Pricing</a>
-                <a href="tracking.html">Track Order</a>
+
                 <a href="contact.html">Support</a>
                 <a href="dashboard.html">Dashboard</a>
 
@@ -92,31 +99,44 @@
     </header>
 
     <!-- 1. Hero Section (Step 7) -->
-    <section id="hero" style="background-image: linear-gradient(to right, rgba(13, 31, 23, 0.9), rgba(13, 31, 23, 0.5)), url('https://images.unsplash.com/photo-1580674285054-bed31e145f59?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; min-height: 100vh; padding-top: 100px; display: flex; align-items: center; justify-content: center; color: #fff;">
-        <div class="container hero-content" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; width: 100%; gap: 3rem;">
-            
+    <section id="hero"
+        style="background-image: linear-gradient(to right, rgba(13, 31, 23, 0.9), rgba(13, 31, 23, 0.5)), url('https://images.unsplash.com/photo-1580674285054-bed31e145f59?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; min-height: 100vh; padding-top: 100px; display: flex; align-items: center; justify-content: center; color: #fff;">
+        <div class="container hero-content"
+            style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; width: 100%; gap: 3rem;">
+
             <!-- Left Column: Text & Buttons -->
             <div style="flex: 1; min-width: 300px; max-width: 650px;">
-                <span style="display: inline-block; padding: 6px 12px; background: rgba(245, 166, 35, 0.2); border: 1px solid var(--secondary-color); color: var(--secondary-color); border-radius: 20px; font-weight: 600; font-size: 0.85rem; margin-bottom: 1.5rem; letter-spacing: 1px; text-transform: uppercase;">#1 Logistics Platform for Sellers</span>
-                
-                <h1 style="font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1; margin-bottom: 1.5rem; text-shadow: 0 4px 10px rgba(0,0,0,0.5); font-weight: 800;">
+                <span
+                    style="display: inline-block; padding: 6px 12px; background: rgba(245, 166, 35, 0.2); border: 1px solid var(--secondary-color); color: var(--secondary-color); border-radius: 20px; font-weight: 600; font-size: 0.85rem; margin-bottom: 1.5rem; letter-spacing: 1px; text-transform: uppercase;">#1
+                    Logistics Platform for Sellers</span>
+
+                <h1
+                    style="font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.1; margin-bottom: 1.5rem; text-shadow: 0 4px 10px rgba(0,0,0,0.5); font-weight: 800;">
                     Compare. Choose.<br><span style="color: var(--secondary-color);">Ship & Track.</span>
                 </h1>
-                
-                <p style="font-size: 1.2rem; color: #e2e8f0; margin-bottom: 2.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5); line-height: 1.6;">
-                    A logistics aggregator platform for small businesses and e-commerce sellers. Compare live shipping rates, book the best option, and manage all shipments from one unified dashboard.
+
+                <p
+                    style="font-size: 1.2rem; color: #e2e8f0; margin-bottom: 2.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.5); line-height: 1.6;">
+                    A logistics aggregator platform for small businesses and e-commerce sellers. Compare live shipping
+                    rates, book the best option, and manage all shipments from one unified dashboard.
                 </p>
-                
+
                 <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
-                    <a href="dashboard.html" class="btn btn-primary" style="padding: 15px 30px; font-size: 1.1rem; border-radius: 8px; box-shadow: 0 10px 20px rgba(245,166,35,0.3);">Get Started For Free</a>
-                    <a href="pricing.html" class="btn btn-secondary" style="padding: 15px 30px; font-size: 1.1rem; border-radius: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); backdrop-filter: blur(5px); color: white;">View Live Rates</a>
+                    <a href="dashboard.html" class="btn btn-primary"
+                        style="padding: 15px 30px; font-size: 1.1rem; border-radius: 8px; box-shadow: 0 10px 20px rgba(245,166,35,0.3); width: 280px; max-width: 100%; text-align: center; display: inline-flex; justify-content: center; align-items: center;">Get
+                        Started For Free</a>
+                    <a href="pricing.html" class="btn btn-secondary"
+                        style="padding: 15px 30px; font-size: 1.1rem; border-radius: 8px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); backdrop-filter: blur(5px); color: white; width: 280px; max-width: 100%; text-align: center; display: inline-flex; justify-content: center; align-items: center;">View
+                        Live Rates</a>
                 </div>
             </div>
 
             <!-- Right Column: Statistics Cards -->
-            <div style="flex: 1; min-width: 280px; max-width: 300px; display: flex; flex-direction: column; justify-content: center; gap: 0.75rem;">
+            <div
+                style="flex: 1; min-width: 280px; max-width: 300px; display: flex; flex-direction: column; justify-content: center; gap: 0.75rem;">
                 <!-- Stat 1 -->
-                <div class="reveal-card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid var(--secondary-color); backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem;">
+                <div class="reveal-card"
+                    style="height:120px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid var(--secondary-color); backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem;">
                     <i data-lucide="truck" style="width: 22px; height: 22px; color: var(--secondary-color);"></i>
                     <div>
                         <h3 style="font-size: 1.3rem; margin: 0; color: #fff; line-height: 1;">15+</h3>
@@ -124,7 +144,8 @@
                     </div>
                 </div>
                 <!-- Stat 2 -->
-                <div class="reveal-card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid var(--success); backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem; transform: translateX(20px);">
+                <div class="reveal-card"
+                    style="height:120px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid var(--success); backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem; transform: translateX(20px);">
                     <i data-lucide="map-pin" style="width: 22px; height: 22px; color: var(--success);"></i>
                     <div>
                         <h3 style="font-size: 1.3rem; margin: 0; color: #fff; line-height: 1;">29K+</h3>
@@ -132,7 +153,8 @@
                     </div>
                 </div>
                 <!-- Stat 3 -->
-                <div class="reveal-card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid #3498db; backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem;">
+                <div class="reveal-card"
+                    style="height:120px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-left: 4px solid #3498db; backdrop-filter: blur(10px); padding: 0.75rem 1rem; border-radius: 10px; display: flex; align-items: center; gap: 1rem;">
                     <i data-lucide="check-circle" style="width: 22px; height: 22px; color: #3498db;"></i>
                     <div>
                         <h3 style="font-size: 1.3rem; margin: 0; color: #fff; line-height: 1;">99%</h3>
@@ -140,7 +162,7 @@
                     </div>
                 </div>
             </div>
-            
+
         </div>
     </section>
 
@@ -155,8 +177,8 @@
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1565891741441-64926e441838?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                            alt="Multi-Courier Selection" style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="https://images.unsplash.com/photo-1778015862504-b877b548266e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Compare Couriers" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div style="margin-bottom: 1rem;"><i data-lucide="git-compare"
                             style="width: 32px; height: 32px; color: var(--secondary-color);"></i></div>
@@ -167,19 +189,20 @@
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1551523891-b38466650eb1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
                             alt="Single Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div style="margin-bottom: 1rem;"><i data-lucide="layout-dashboard"
                             style="width: 32px; height: 32px; color: var(--secondary-color);"></i></div>
                     <h3>Single Dashboard</h3>
-                    <p>Manage all your shipments, track orders, and generate labels from one centralized control center.</p>
+                    <p>Manage all your shipments, track orders, and generate labels from one centralized control center.
+                    </p>
                     <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
                 </div>
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
                             alt="Seamless Booking" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div style="margin-bottom: 1rem;"><i data-lucide="truck"
@@ -189,49 +212,46 @@
                     <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
                 </div>
                 <div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-            alt="Print Labels" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="printer"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>Print Labels</h3>
-    <p>Easily generate and print shipping labels directly from the platform.</p>
-    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
-</div>
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1631010231931-d2c396b444ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Print Labels" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="printer" style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Print Labels</h3>
+                    <p>Easily generate and print shipping labels directly from the platform.</p>
+                    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
+                </div>
 
-<div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-            alt="Live Tracking" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="map-pin"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>Live Tracking</h3>
-    <p>Monitor all your shipments in real-time with automated status updates.</p>
-    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
-</div>
+                <div class="card">
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1604357209793-fca5dca89f97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Live Tracking" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="map-pin" style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Live Tracking</h3>
+                    <p>Monitor all your shipments in real-time with automated status updates.</p>
+                    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
+                </div>
 
-<div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1580674285054-bed31e145f59?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-            alt="COD Support" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="banknote"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>COD Support</h3>
-    <p>Easily manage Cash on Delivery shipments with reliable courier partners.</p>
-    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
-</div>
+                <div class="card">
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1512358958014-b651a7ee1773?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="COD Support" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="banknote" style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>COD Support</h3>
+                    <p>Easily manage Cash on Delivery shipments with reliable courier partners.</p>
+                    <a href="services.html" class="btn btn-primary" style="margin-top: 1.5rem;">Learn More</a>
+                </div>
             </div>
         </div>
     </section>
@@ -240,16 +260,20 @@
     <section id="about" style="background-color: var(--bg-secondary); text-align: center;">
         <div class="container">
             <div style="max-width: 900px; margin: 0 auto;">
-                <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 2rem;">Simplifying Logistics for E-commerce</h2>
+                <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 2rem;">Simplifying Logistics for E-commerce
+                </h2>
                 <div style="border-radius: var(--border-radius); overflow: hidden; height: 400px; margin-bottom: 3rem;">
                     <img src="https://images.unsplash.com/photo-1565891741441-64926e441838?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
                         alt="Global Logistics Network" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
-                <p style="margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 800px; margin-left: auto; margin-right: auto;">
-                    ShipSync was founded on the belief that small businesses deserve simple and affordable shipping. We bring top couriers to one intuitive dashboard.
+                <p
+                    style="margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    ShipSync was founded on the belief that small businesses deserve simple and affordable shipping. We
+                    bring top couriers to one intuitive dashboard.
                 </p>
-                
-                <div class="centered-list" style="display: inline-flex; flex-direction: column; align-items: flex-start; gap: 1rem; text-align: left;">
+
+                <div class="centered-list"
+                    style="display: inline-flex; flex-direction: column; align-items: flex-start; gap: 1rem; text-align: left;">
                     <div style="display: flex; align-items: center; gap: 1rem;">
                         <i data-lucide="check-circle" style="color: var(--success);"></i>
                         <span style="font-weight: 500;">Compare top courier partners instantly</span>
@@ -286,77 +310,81 @@
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?w=800&q=80"
-                            alt="Automated Label Generation" style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="https://images.unsplash.com/photo-1561069934-eee225952461?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Lowest Shipping Rates" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <div style="margin-bottom: 1rem;"><i data-lucide="layout"
+                    <div style="margin-bottom: 1rem;"><i data-lucide="trending-down"
                             style="width: 32px; height: 32px; color: var(--secondary-color);"></i></div>
-                    <h3>Interactive Family</h3>
-                    <p>Beautifully designed, digital family trees that you can share with your family instantly.</p>
+                    <h3>Lowest Rates Guaranteed</h3>
+                    <p>Get the most competitive shipping rates by comparing prices across 15+ courier partners in real
+                        time.</p>
                 </div>
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?w=800&q=80"
-                            alt="Secure Data Handling" style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="https://images.unsplash.com/photo-1626863905121-3b0c0ed7b94c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="24/7 Customer Support" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
-                    <div style="margin-bottom: 1rem;"><i data-lucide="shield"
+                    <div style="margin-bottom: 1rem;"><i data-lucide="headphones"
                             style="width: 32px; height: 32px; color: var(--secondary-color);"></i></div>
-                    <h3>Privacy Guaranteed</h3>
-                    <p>Your data is encrypted and secure. You control who sees your family history details.</p>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated logistics experts are available round the clock to resolve shipping issues and
+                        queries.</p>
                 </div>
                 <div class="card">
                     <div
                         style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-                        <img src="https://images.unsplash.com/photo-1586528116311-ad8ed7c663c0?w=800&q=80"
-                            alt="Live Tracking" style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="https://images.unsplash.com/photo-1548345680-f5475ea5df84?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Real-Time Tracking" style="width: 100%; height: 100%; object-fit: cover;">
                     </div>
                     <div style="margin-bottom: 1rem;"><i data-lucide="map-pin"
                             style="width: 32px; height: 32px; color: var(--secondary-color);"></i></div>
-                    <h3>Live Tracking</h3>
-                    <p>Visualize the journey your ancestors took from their homeland to where you are today.</p>
+                    <h3>Real-Time Visibility</h3>
+                    <p>Track every shipment across all couriers with live status updates, ETA predictions, and delivery
+                        alerts.</p>
                 </div>
                 <div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1556740714-a839b88f5f00?w=800&q=80"
-            alt="Dedicated Account Managers" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="users"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>Expert </h3>
-    <p>Our experienced researchers ensure accurate, well-documented lineage discoveries you can trust.</p>
-</div>
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1488998527040-85054a85150e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Dedicated Account Managers" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="users" style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Dedicated Account Managers</h3>
+                    <p>Get a personal account manager who understands your business and optimizes your shipping
+                        strategy.</p>
+                </div>
 
-<div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1551523891-b38466650eb1?w=800&q=80"
-            alt="Precise Analytics" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="check-circle"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>Historical Accuracy</h3>
-    <p>Every detail is verified using authentic records to ensure your family history is reliable and precise.</p>
-</div>
+                <div class="card">
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Shipping Analytics" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="bar-chart-2"
+                            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Shipping Analytics</h3>
+                    <p>Gain actionable insights with detailed reports on delivery performance, costs, and courier
+                        reliability.</p>
+                </div>
 
-<div class="card">
-    <div
-        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
-        <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=800&q=80"
-            alt="Worldwide Coverage" style="width: 100%; height: 100%; object-fit: cover;">
-    </div>
-    <div style="margin-bottom: 1rem;">
-        <i data-lucide="globe"
-            style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
-    </div>
-    <h3>Global Records</h3>
-    <p>We connect you with archives and records from around the world to uncover your complete heritage.</p>
-</div>
+                <div class="card">
+                    <div
+                        style="width: 100%; height: 180px; border-radius: var(--border-radius); overflow: hidden; margin-bottom: 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1627019866926-b6030ff785fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Pan-India Coverage" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <i data-lucide="globe" style="width: 32px; height: 32px; color: var(--secondary-color);"></i>
+                    </div>
+                    <h3>Pan-India Coverage</h3>
+                    <p>Ship to 29,000+ pin codes across India with reliable delivery partners covering every corner of
+                        the country.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -366,43 +394,46 @@
         <div class="container">
             <div style="text-align: center; margin-bottom: 4rem;">
                 <h2 style="font-size: 2.5rem;">What Our Clients Say</h2>
-                <p>Real stories from people who found their missing puzzle pieces.</p>
+                <p>Real stories from businesses who scaled their operations with ShipSync.</p>
             </div>
             <div class="grid grid-3">
                 <div class="card">
-                    <p style="font-style: italic; margin-bottom: 1.5rem;">"I never knew my great-grandfather served in
-                        the navy until ShipSync found his original service records in the archives!"</p>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"We slashed our monthly shipping expenses by
+                        25% within the first month. Comparing rates across multiple couriers instantly is a complete
+                        game-changer!"</p>
                     <div style="display: flex; flex-direction: column; align-items: center;">
                         <div
                             style="width: 60px; height: 60px; border-radius: 50%; overflow: hidden; margin-bottom: 0.5rem;">
                             <img src="https://i.pravatar.cc/150?u=1" alt="User" style="width: 100%;">
                         </div>
                         <h4 style="margin: 0;">Eleanor Vance</h4>
-                        <span style="font-size: 0.8rem; color: var(--text-secondary);">History Teacher</span>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">E-commerce Seller</span>
                     </div>
                 </div>
                 <div class="card">
-                    <p style="font-style: italic; margin-bottom: 1.5rem;">"Friendly, professional, and thorough. They
-                        handled my complex international case with such expertise. Highly recommend!"</p>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"Friendly support, professional interface, and
+                        seamless API integration. They handled our peak holiday season volume without a single hitch!"
+                    </p>
                     <div style="display: flex; flex-direction: column; align-items: center;">
                         <div
                             style="width: 60px; height: 60px; border-radius: 50%; overflow: hidden; margin-bottom: 0.5rem;">
                             <img src="https://i.pravatar.cc/150?u=2" alt="User" style="width: 100%;">
                         </div>
                         <h4 style="margin: 0;">Jonathan Miller</h4>
-                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Retired Engineer</span>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Logistics Director</span>
                     </div>
                 </div>
                 <div class="card">
-                    <p style="font-style: italic; margin-bottom: 1.5rem;">"The interactive dashboard makes it so easy to
-                        follow the progress. I love seeing the documents pop up as they are found."</p>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"The real-time unified dashboard makes it
+                        incredibly easy to track orders across multiple courier services. Our team saves hours of work
+                        every day."</p>
                     <div style="display: flex; flex-direction: column; align-items: center;">
                         <div
                             style="width: 60px; height: 60px; border-radius: 50%; overflow: hidden; margin-bottom: 0.5rem;">
                             <img src="https://i.pravatar.cc/150?u=3" alt="User" style="width: 100%;">
                         </div>
                         <h4 style="margin: 0;">Sarah Jenkins</h4>
-                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Business Owner</span>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">D2C Brand Owner</span>
                     </div>
                 </div>
             </div>
@@ -413,15 +444,16 @@
     <section id="cta" style="padding: 0;">
         <div class="container"
             style="background-color: var(--primary-color); border-radius: var(--border-radius); padding: 4rem; color: #fff; text-align: center; margin-bottom: -40px; position: relative; z-index: 2;">
-            <h2 style="font-size: 2.5rem; color: #fff;">Start Your Journey Today</h2>
+            <h2 style="font-size: 2.5rem; color: #fff;">Optimize Your Shipping Today</h2>
             <p style="color: #f0f0f0; margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">
-                Don't let your family's history fade into obscurity. Secure your heritage for future generations now.
+                Join thousands of e-commerce brands and sellers who use ShipSync to streamline booking, compare rates,
+                and track deliveries.
             </p>
             <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
-                <a href="contact.html" class="btn btn-secondary" style="min-width: 220px;">Request a Quote</a>
-                <a href="about.html" class="btn btn-primary"
-                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); min-width: 220px;">Download
-                    Report</a>
+                <a href="register.html" class="btn btn-secondary" style="min-width: 220px;">Create Free Account</a>
+                <a href="pricing.html" class="btn btn-primary"
+                    style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); min-width: 220px;">Compare
+                    Rates</a>
             </div>
         </div>
     </section>
@@ -435,26 +467,31 @@
                         <i data-lucide="truck"></i>
                         <span>ShipSync</span>
                     </a>
-                    <p>Making logistics professional, accessible, and fascinating for everyone.</p>
+                    <p>Streamlining e-commerce fulfillment with intelligent rate comparison, unified tracking, and
+                        reliable courier aggregation.</p>
                     <div class="footer-social">
                         <a href="#" class="social-link social-fb" aria-label="Facebook">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-tw" aria-label="X">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.292 19.49h2.039L6.486 3.24H4.298l13.311 17.403z"/>
+                                <path
+                                    d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 6.064-6.932zm-1.292 19.49h2.039L6.486 3.24H4.298l13.311 17.403z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-ig" aria-label="Instagram">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.014 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.014 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.645-1.44-1.44s.645-1.44 1.44-1.44c.794 0 1.44.645 1.44 1.44z"/>
+                                <path
+                                    d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.014 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.014 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.645-1.44-1.44s.645-1.44 1.44-1.44c.794 0 1.44.645 1.44 1.44z" />
                             </svg>
                         </a>
                         <a href="#" class="social-link social-ln" aria-label="LinkedIn">
                             <svg viewBox="0 0 24 24" fill="white" style="width: 20px; height: 20px;">
-                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
                             </svg>
                         </a>
                     </div>
@@ -479,9 +516,11 @@
                         </li>
                         <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">ShipSync Blog</a>
                         </li>
-                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Archive Access</a>
+                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">API
+                                Documentation</a>
                         </li>
-                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Client Support</a>
+                        <li><a href="#" style="text-decoration: none; color: var(--text-secondary);">Customer
+                                Support</a>
                         </li>
                     </ul>
                 </div>
@@ -489,16 +528,16 @@
                     <h4>Contact</h4>
                     <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i data-lucide="mail"></i>
-                            info@ShipSync.com</li>
+                            support@ShipSync.com</li>
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i
-                                data-lucide="phone"></i> +1 (800) ROOTS-4U</li>
+                                data-lucide="phone"></i> +1 (800) 555-0199</li>
                         <li style="display: flex; gap: 0.5rem; color: var(--text-secondary);"><i
                                 data-lucide="map-pin"></i> 123 Logistics Lane, Boston, MA</li>
                     </ul>
                 </div>
             </div>
             <div style="border-top: 1px solid var(--border-color); padding-top: 2rem; text-align: center;">
-                <p>&copy; 2026 ShipSync ShipSync Services. All rights reserved.</p>
+                <p>&copy; 2026 ShipSync Services. All rights reserved.</p>
             </div>
         </div>
     </footer>
@@ -511,4 +550,3 @@
 </body>
 
 </html>
-

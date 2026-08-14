@@ -6,9 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Create Account | ShipSync</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231b4332%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M12 2l-7 7h4l-5 5h6l-4 4h10l-4-4h6l-5-5h4l-7-7z%22/><path d=%22M12 18v4%22/></svg>">
+    <link rel="icon" type="image/x-icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23f59e0b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%221%22 y=%223%22 width=%2215%22 height=%2213%22 rx=%222%22 ry=%222%22/><polygon points=%2216 8 20 8 23 11 23 16 16 16 16 8%22/><circle cx=%225.5%22 cy=%2218.5%22 r=%222.5%22/><circle cx=%2218.5%22 cy=%2218.5%22 r=%222.5%22/></svg>">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <!-- Lucide Icons -->
@@ -150,16 +153,16 @@
 
     <div class="auth-container">
         <div class="auth-controls">
-            <button class="icon-btn theme-toggle"  aria-label="Toggle Dark Mode"><i
-                    data-lucide="moon"></i></button>
-            <button class="icon-btn rtl-toggle"  aria-label="Toggle RTL Mode"><span style="font-weight: 800; font-size: 0.75rem;">RTL</span></button>
+            <button class="icon-btn theme-toggle" aria-label="Toggle Dark Mode"><i data-lucide="moon"></i></button>
+            <button class="icon-btn rtl-toggle" aria-label="Toggle RTL Mode"><span
+                    style="font-weight: 800; font-size: 0.75rem;">RTL</span></button>
         </div>
 
         <div class="auth-card">
 
             <div class="auth-logo">
                 <a href="index.html" class="logo" style="justify-content: center;">
-                    <i data-lucide="truck" ></i>
+                    <i data-lucide="truck"></i>
                     <span>ShipSync</span>
                 </a>
                 <h2 style="margin: 0; font-size: 1.2rem;">Join ShipSync</h2>
@@ -167,16 +170,16 @@
             </div>
 
             <form class="auth-form" action="dashboard.html">
-                    <div class="input-group">
-                        <label>First Name</label>
-                        <input type="text" placeholder="" required>
-                    </div>
-                    
-                
                 <div class="input-group">
-                        <label>Last Name</label>
-                        <input type="text" placeholder="" required>
-                    </div>
+                    <label>First Name</label>
+                    <input type="text" placeholder="" required>
+                </div>
+
+
+                <div class="input-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="" required>
+                </div>
                 <div class="input-group">
                     <label>Email Address</label>
                     <input type="email" placeholder="" required>
@@ -191,9 +194,14 @@
                     <input type="password" id="password-input" placeholder="" required>
                     <i data-lucide="eye" class="eye-toggle" id="eye-toggle"></i>
                 </div>
-                <div style="display: flex; align-items: flex-start; gap: 0.8rem; font-size: 0.85rem; color: var(--text-secondary);">
-                    <input type="checkbox" id="terms" required style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--secondary-color); margin-top: 2px;">
-                    <label for="terms" style="cursor: pointer;">By signing up, you agree to our <a href="#" style="color: var(--secondary-color); font-weight: 600;">Terms of Service</a> and <a href="#" style="color: var(--secondary-color); font-weight: 600;">Privacy Policy</a>.</label>
+                <div
+                    style="display: flex; align-items: flex-start; gap: 0.8rem; font-size: 0.85rem; color: var(--text-secondary);">
+                    <input type="checkbox" id="terms" required
+                        style="width: 18px; height: 18px; cursor: pointer; accent-color: var(--secondary-color); margin-top: 2px;">
+                    <label for="terms" style="cursor: pointer;">By signing up, you agree to our <a href="#"
+                            style="color: var(--secondary-color); font-weight: 600;">Terms of Service</a> and <a
+                            href="#" style="color: var(--secondary-color); font-weight: 600;">Privacy
+                            Policy</a>.</label>
                 </div>
 
                 <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Create
@@ -212,16 +220,21 @@
             <div class="social-auth">
                 <button class="social-btn">
                     <svg style="width: 18px; height: 18px;" viewBox="0 0 24 24">
-                        <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-                        <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-1 .67-2.28 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-                        <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/>
-                        <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                        <path fill="#4285F4"
+                            d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                        <path fill="#34A853"
+                            d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-1 .67-2.28 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                        <path fill="#FBBC05"
+                            d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" />
+                        <path fill="#EA4335"
+                            d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
                     </svg>
                     Google
                 </button>
                 <button class="social-btn">
                     <svg style="width: 18px; height: 18px;" viewBox="0 0 384 512">
-                        <path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
+                        <path fill="currentColor"
+                            d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" />
                     </svg>
                     Apple
                 </button>
@@ -253,4 +266,3 @@
 </body>
 
 </html>
-

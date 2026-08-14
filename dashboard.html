@@ -7,7 +7,7 @@
     <title>Client Dashboard | ShipSync</title>
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon"
-        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%231b4332%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M12 2l-7 7h4l-5 5h6l-4 4h10l-4-4h6l-5-5h4l-7-7z%22/><path d=%22M12 18v4%22/></svg>">
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23f59e0b%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%221%22 y=%223%22 width=%2215%22 height=%2213%22 rx=%222%22 ry=%222%22/><polygon points=%2216 8 20 8 23 11 23 16 16 16 16 8%22/><circle cx=%225.5%22 cy=%2218.5%22 r=%222.5%22/><circle cx=%2218.5%22 cy=%2218.5%22 r=%222.5%22/></svg>">
     <!-- Google Fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
@@ -56,11 +56,11 @@
         .sidebar-logo {
             display: flex;
             align-items: center;
-            gap: 0.8rem;
-            font-size: 1.8rem;
+            gap: 0.75rem;
+            font-size: 1.7rem;
             font-weight: 800;
-            margin-bottom: 3rem;
-            color: var(--primary-color) !important;
+            margin-bottom: 1.5rem;
+            color: var(--secondary-color) !important;
             text-decoration: none;
             transition: var(--transition);
         }
@@ -68,22 +68,18 @@
         .sidebar-logo i {
             width: 32px;
             height: 32px;
-            color: var(--secondary-color);
-        }
-
-        [data-theme="dark"] .sidebar-logo {
             color: var(--secondary-color) !important;
         }
 
         .sidebar-logo span {
-            color: inherit;
+            color: var(--secondary-color) !important;
         }
 
         .sidebar-nav {
             list-style: none;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
+            gap: 0.4rem;
             flex-grow: 1;
         }
 
@@ -91,7 +87,7 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            padding: 0.8rem 1.2rem;
+            padding: 0.6rem 1rem;
             border-radius: 12px;
             color: var(--text-secondary);
             text-decoration: none;
@@ -112,10 +108,10 @@
 
         .sidebar-bottom {
             border-top: 1px solid var(--border-color);
-            padding-top: 2rem;
+            padding-top: 1rem;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
+            gap: 0.4rem;
         }
 
         .main-content {
@@ -456,7 +452,330 @@
                 text-align: center;
             }
             .profile-card-fix {
-                padding: 1.5rem !important;
+                 padding: 1.5rem !important;
+            }
+        }
+
+        /* Create Shipment & Compare Rates Styles */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            width: 100%;
+        }
+        .form-group-dash {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1.2rem;
+        }
+        .form-group-dash label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            text-align: left !important;
+        }
+        .form-group-dash input,
+        .form-group-dash select,
+        .form-group-dash textarea {
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+        .form-group-dash input:focus,
+        .form-group-dash select:focus,
+        .form-group-dash textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+        
+        /* Courier Cards & Comparison grid */
+        .courier-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .courier-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+        }
+        .courier-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--secondary-color);
+        }
+        .courier-card.best-value::before {
+            content: "BEST RATED";
+            position: absolute;
+            top: -12px;
+            background: var(--secondary-color);
+            color: #fff;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+        .courier-card.cheapest::before {
+            content: "CHEAPEST";
+            position: absolute;
+            top: -12px;
+            background: var(--success);
+            color: #fff;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+        .courier-card.fastest::before {
+            content: "FASTEST";
+            position: absolute;
+            top: -12px;
+            background: #3498db;
+            color: #fff;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+        .courier-logo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--bg-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            border: 1px solid var(--border-color);
+        }
+        .courier-logo i {
+            width: 32px;
+            height: 32px;
+        }
+        .courier-name {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .courier-type {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        .courier-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        [data-theme="dark"] .courier-price {
+            color: var(--secondary-color);
+        }
+        .courier-eta {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Tracking List and Timelines */
+        .tracking-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .tracking-item-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.5rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .tracking-item-row:hover {
+            border-color: var(--secondary-color);
+            box-shadow: var(--shadow-sm);
+        }
+        .tracking-item-row.active-selection {
+            border-color: var(--secondary-color);
+            background: rgba(245, 158, 11, 0.03);
+        }
+        .tracking-badge-dash {
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .tracking-badge-dash.in-transit {
+            background: rgba(52, 152, 219, 0.1);
+            color: #3498db;
+        }
+        .tracking-badge-dash.delivered {
+            background: rgba(39, 174, 96, 0.1);
+            color: var(--success);
+        }
+        .tracking-badge-dash.out-for-delivery {
+            background: rgba(230, 126, 34, 0.1);
+            color: var(--warning);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 5px;
+            bottom: -20px;
+            width: 2px;
+            background: var(--border-color);
+        }
+        .timeline-item:last-child::before {
+            display: none;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 0px;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--border-color);
+            border: 2px solid var(--card-bg);
+            transition: var(--transition);
+            z-index: 2;
+        }
+        .timeline-item.completed .timeline-dot {
+            background: var(--success);
+        }
+        .timeline-item.active .timeline-dot {
+            background: var(--secondary-color);
+            box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2);
+        }
+
+        .form-grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .form-grid,
+            .form-grid-3 {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            .tracking-item-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+
+        /* Beautiful Form Section Cards & Estimator Styles */
+        .form-step-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.8rem;
+            margin-bottom: 1.5rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+        .form-step-card:hover {
+            border-color: var(--secondary-color);
+            box-shadow: var(--shadow-md);
+        }
+        .form-step-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--primary-color);
+        }
+        .form-step-header h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin: 0;
+            text-align: left !important;
+            width: auto;
+        }
+        .form-step-header i {
+            width: 20px;
+            height: 20px;
+            color: var(--secondary-color);
+        }
+        [data-theme="dark"] .form-step-header {
+            color: var(--secondary-color);
+        }
+        [data-theme="dark"] .form-step-header i {
+            color: var(--text-primary);
+        }
+        .estimate-badge-container {
+            background: linear-gradient(135deg, rgba(27, 67, 50, 0.05), rgba(245, 158, 11, 0.05));
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        /* Full Width Live Estimate Bar Styles */
+        .live-estimate-bar {
+            display: grid;
+            grid-template-columns: 1.2fr 2fr;
+            gap: 2rem;
+            align-items: center;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 1.8rem 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+            border-color: var(--secondary-color);
+        }
+        @media (max-width: 991px) {
+            .live-estimate-bar {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 1.5rem;
+            }
+            .live-estimate-bar > div:first-child {
+                border-right: none !important;
+                padding-right: 0 !important;
+                border-bottom: 1px solid var(--border-color);
+                padding-bottom: 1.5rem;
+            }
+            .live-estimate-bar > div:last-child {
+                justify-content: flex-start;
+                gap: 1.5rem;
             }
         }
     </style>
@@ -615,191 +934,287 @@
                 </div>
             </div>
 
-            <!-- Family Tree Section -->
-            <div id="section-family-tree" class="dashboard-section" style="display: none;">
+            <!-- Create Shipment Section -->
+            <div id="section-create-shipment" class="dashboard-section" style="display: none;">
                 <div class="dashboard-header">
-                    <h1>Your Family Tree</h1>
-                    <p>Visualizing your lineage through the centuries.</p>
+                    <h1>Create New Shipment</h1>
+                    <p>Enter the sender, recipient, and package specifications to generate optimal routing rates.</p>
                 </div>
-
-                <!-- Progress Overview -->
-                <div class="card"
-                    style="padding: 2rem; margin-bottom: 2rem; align-items: flex-start; text-align: left;">
-                    <h3 style="margin-bottom: 1.5rem; text-align: center; width: 100%;">In Transit Overview</h3>
-                    <div style="width: 100%; display: flex; flex-direction: column; gap: 1.5rem;">
-                        <div>
-                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
-                                <span style="font-weight: 600;">Overall Completion</span>
-                                <span style="color: var(--secondary-color); font-weight: 700;">85%</span>
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <!-- Integrated Live Estimate Bar (Full Width) -->
+                    <div class="live-estimate-bar">
+                        <!-- Left Part: Cost Display -->
+                        <div style="display: flex; align-items: center; gap: 1.5rem; border-right: 1px solid var(--border-color); padding-right: 2rem;">
+                            <div style="padding: 1rem; background: rgba(245, 158, 11, 0.1); border-radius: 50%; color: var(--secondary-color); display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 60px; height: 60px;">
+                                <i data-lucide="activity" style="width: 32px; height: 32px;"></i>
                             </div>
-                            <div
-                                style="width: 100%; height: 10px; background: var(--bg-secondary); border-radius: 99px; overflow: hidden;">
-                                <div
-                                    style="width: 85%; height: 100%; background: linear-gradient(90deg, var(--primary-color), var(--secondary-color)); border-radius: 99px; transition: width 0.8s ease;">
-                                </div>
+                            <div style="text-align: left;">
+                                <span style="font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 0.2rem; letter-spacing: 0.5px;">Estimated Shipping Charge</span>
+                                <strong id="estimated-cost-range" style="font-size: 2.6rem; font-weight: 800; color: var(--secondary-color); line-height: 1.1;">₹55 - ₹120</strong>
+                                <span style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-top: 0.2rem;">Based on dimensions & weight inputs</span>
                             </div>
                         </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
-                                <span style="font-weight: 600;">Generations Documented</span>
-                                <span style="color: var(--secondary-color); font-weight: 700;">5 of 8</span>
+                        <!-- Right Part: Weight breakdown indicators -->
+                        <div style="display: flex; gap: 2.5rem; justify-content: space-around; flex-wrap: wrap;">
+                            <div style="text-align: left;">
+                                <span style="font-size: 0.8rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem; font-weight: 500;">Dead Weight</span>
+                                <strong id="estimator-weight" style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary);">1.00 kg</strong>
                             </div>
-                            <div style="display: flex; gap: 0.5rem;">
-                                <div style="flex: 1; height: 10px; background: var(--primary-color); border-radius: 99px;"
-                                    title="Gen 1"></div>
-                                <div style="flex: 1; height: 10px; background: var(--primary-color); border-radius: 99px;"
-                                    title="Gen 2"></div>
-                                <div style="flex: 1; height: 10px; background: var(--primary-color); border-radius: 99px;"
-                                    title="Gen 3"></div>
-                                <div style="flex: 1; height: 10px; background: var(--primary-color); border-radius: 99px;"
-                                    title="Gen 4"></div>
-                                <div style="flex: 1; height: 10px; background: var(--primary-color); border-radius: 99px;"
-                                    title="Gen 5"></div>
-                                <div style="flex: 1; height: 10px; background: var(--bg-secondary); border-radius: 99px; border: 1px dashed var(--border-color);"
-                                    title="Gen 6 (In Progress)"></div>
-                                <div style="flex: 1; height: 10px; background: var(--bg-secondary); border-radius: 99px; border: 1px dashed var(--border-color);"
-                                    title="Gen 7 (Pending)"></div>
-                                <div style="flex: 1; height: 10px; background: var(--bg-secondary); border-radius: 99px; border: 1px dashed var(--border-color);"
-                                    title="Gen 8 (Pending)"></div>
+                            <div style="text-align: left;">
+                                <span style="font-size: 0.8rem; color: var(--text-secondary); display: block; margin-bottom: 0.25rem; font-weight: 500;">Volumetric Weight</span>
+                                <strong id="estimator-volumetric" style="font-size: 1.25rem; font-weight: 700; color: var(--text-secondary);">0.68 kg</strong>
                             </div>
-                            <div
-                                style="display: flex; gap: 1.5rem; margin-top: 0.75rem; font-size: 0.78rem; color: var(--text-secondary);">
-                                <span style="display: flex; align-items: center; gap: 0.4rem;"><span
-                                        style="width: 10px; height: 10px; background: var(--primary-color); border-radius: 50%; display: inline-block;"></span>
-                                    Completed</span>
-                                <span style="display: flex; align-items: center; gap: 0.4rem;"><span
-                                        style="width: 10px; height: 10px; background: var(--bg-secondary); border: 1px dashed var(--border-color); border-radius: 50%; display: inline-block;"></span>
-                                    Pending</span>
-                            </div>
-                        </div>
-                        <div>
-                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
-                                <span style="font-weight: 600;">Documents Verified</span>
-                                <span style="color: var(--secondary-color); font-weight: 700;">47 / 55</span>
-                            </div>
-                            <div
-                                style="width: 100%; height: 10px; background: var(--bg-secondary); border-radius: 99px; overflow: hidden;">
-                                <div style="width: 85%; height: 100%; background: var(--success); border-radius: 99px;">
-                                </div>
+                            <div style="text-align: left; padding-left: 2rem; border-left: 2px dashed var(--border-color);">
+                                <span style="font-size: 0.8rem; color: var(--primary-color); font-weight: 600; display: block; margin-bottom: 0.25rem;">Billable Weight</span>
+                                <strong id="estimator-billable" style="font-size: 1.35rem; font-weight: 800; color: var(--primary-color);">1.00 kg</strong>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Booking Form -->
+                    <form id="create-shipment-form">
+                        <!-- Sender Information -->
+                        <div class="form-step-card">
+                            <div class="form-step-header">
+                                <i data-lucide="user-check"></i>
+                                <h3>1. Sender Details</h3>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group-dash">
+                                    <label>Sender Name</label>
+                                    <input type="text" placeholder="John Doe" required value="Jonathan Miller">
+                                </div>
+                                <div class="form-group-dash">
+                                    <label>Sender Phone</label>
+                                    <input type="text" placeholder="+91 XXXXX XXXXX" required value="+91 98765 43210">
+                                </div>
+                            </div>
+                            <div class="form-group-dash" style="margin-bottom: 0;">
+                                <label>Sender Address</label>
+                                <textarea rows="2" placeholder="Complete pickup address..." required>123 Logistics Lane, Boston, MA</textarea>
+                            </div>
+                        </div>
+
+                        <!-- Recipient Information -->
+                        <div class="form-step-card">
+                            <div class="form-step-header">
+                                <i data-lucide="map-pin"></i>
+                                <h3>2. Recipient Details</h3>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group-dash">
+                                    <label>Recipient Name</label>
+                                    <input type="text" placeholder="Receiver name" required id="shipment-recipient-name">
+                                </div>
+                                <div class="form-group-dash">
+                                    <label>Recipient Phone</label>
+                                    <input type="text" placeholder="+91 XXXXX XXXXX" required>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group-dash">
+                                    <label>Destination Pincode</label>
+                                    <input type="text" placeholder="e.g. 400001" required id="shipment-pincode">
+                                </div>
+                                <div class="form-group-dash">
+                                    <label>Destination City</label>
+                                    <input type="text" placeholder="e.g. Mumbai" required id="shipment-city">
+                                </div>
+                            </div>
+                            <div class="form-group-dash" style="margin-bottom: 0;">
+                                <label>Delivery Address</label>
+                                <textarea rows="2" placeholder="Complete delivery address..." required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Package Specifications -->
+                        <div class="form-step-card">
+                            <div class="form-step-header">
+                                <i data-lucide="box"></i>
+                                <h3>3. Package Details</h3>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group-dash">
+                                    <label>Package Weight (kg)</label>
+                                    <input type="number" step="0.1" value="1.0" min="0.1" id="shipment-weight" required>
+                                </div>
+                                <div class="form-group-dash">
+                                    <label>Declared Value (₹)</label>
+                                    <input type="number" value="1000" min="1" required>
+                                </div>
+                            </div>
+                            <div class="form-grid-3" style="margin-bottom: 0;">
+                                <div class="form-group-dash" style="margin-bottom: 0;">
+                                    <label>Length (cm)</label>
+                                    <input type="number" value="15" min="1" id="shipment-length" required>
+                                </div>
+                                <div class="form-group-dash" style="margin-bottom: 0;">
+                                    <label>Width (cm)</label>
+                                    <input type="number" value="15" min="1" id="shipment-width" required>
+                                </div>
+                                <div class="form-group-dash" style="margin-bottom: 0;">
+                                    <label>Height (cm)</label>
+                                    <input type="number" value="15" min="1" id="shipment-height" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem; justify-content: center; padding: 1.1rem 2.2rem; font-size: 1.05rem;">
+                            <span>Calculate & Compare Rates</span>
+                            <i data-lucide="calculator"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Compare Rates Section -->
+            <div id="section-compare-rates" class="dashboard-section" style="display: none;">
+                <div class="dashboard-header">
+                    <h1>Compare Courier Rates</h1>
+                    <p>Compare shipping rates and estimated delivery times from multiple courier partners in real time.</p>
                 </div>
 
-                <div class="card" style="padding: 3rem; text-align: center;">
-                    <i data-lucide="git-branch"
-                        style="width: 64px; height: 64px; color: var(--secondary-color); margin-bottom: 1.5rem;"></i>
-                    <h2>Interactive Tree View</h2>
-                    <p style="max-width: 600px; margin: 0 auto 2rem;">Our researchers are digitizing your full
-                        8-generation tree. Generation 6 research is currently underway.</p>
-                    <div class="btn-group-mobile" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; width: 100%;">
-                        <button class="btn btn-primary">View Draft Tree</button>
-                        <button class="btn btn-secondary">Download PDF</button>
+                <div class="card" style="padding: 1.5rem; margin-bottom: 2rem; align-items: center; text-align: center;">
+                    <div style="display: flex; gap: 1.5rem; align-items: center; justify-content: center; flex-wrap: wrap;">
+                        <span>Filters:</span>
+                        <button class="btn btn-secondary active-filter" style="min-width: auto; padding: 0.5rem 1.2rem; font-size: 0.85rem;" id="filter-all">All Couriers</button>
+                        <button class="btn btn-secondary" style="min-width: auto; padding: 0.5rem 1.2rem; font-size: 0.85rem; background: transparent; border: 1px solid var(--border-color); color: var(--text-secondary);" id="filter-cheapest">Cheapest</button>
+                        <button class="btn btn-secondary" style="min-width: auto; padding: 0.5rem 1.2rem; font-size: 0.85rem; background: transparent; border: 1px solid var(--border-color); color: var(--text-secondary);" id="filter-fastest">Fastest</button>
+                    </div>
+                </div>
+
+                <div class="courier-grid" id="courier-list-grid">
+                    <!-- Delhivery Elite -->
+                    <div class="courier-card best-value" data-price="95" data-eta="2">
+                        <div class="courier-logo">
+                            <i data-lucide="zap" style="color: var(--secondary-color);"></i>
+                        </div>
+                        <div class="courier-name">Delhivery Elite</div>
+                        <div class="courier-type">Air Express • Rating: 4.8/5</div>
+                        <div class="courier-price">₹95</div>
+                        <div class="courier-eta">Delivery: 1-2 Days</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="Delhivery Elite" style="width: 100%; justify-content: center;">Book Now</button>
+                    </div>
+
+                    <!-- ExpressGo -->
+                    <div class="courier-card fastest" data-price="120" data-eta="1">
+                        <div class="courier-logo">
+                            <i data-lucide="plane" style="color: #3498db;"></i>
+                        </div>
+                        <div class="courier-name">ExpressGo</div>
+                        <div class="courier-type">Next Day Air • Rating: 4.6/5</div>
+                        <div class="courier-price">₹120</div>
+                        <div class="courier-eta">Delivery: 1 Day (Tomorrow)</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="ExpressGo" style="width: 100%; justify-content: center;">Book Now</button>
+                    </div>
+
+                    <!-- BlueDart Premium -->
+                    <div class="courier-card fastest" data-price="180" data-eta="1">
+                        <div class="courier-logo">
+                            <i data-lucide="plane-takeoff" style="color: #f1c40f;"></i>
+                        </div>
+                        <div class="courier-name">BlueDart Premium</div>
+                        <div class="courier-type">Same Day Priority • Rating: 4.9/5</div>
+                        <div class="courier-price">₹180</div>
+                        <div class="courier-eta">Delivery: Same Day (By 9 PM)</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="BlueDart Premium" style="width: 100%; justify-content: center;">Book Now</button>
+                    </div>
+
+                    <!-- SafeRoute -->
+                    <div class="courier-card" data-price="65" data-eta="4">
+                        <div class="courier-logo">
+                            <i data-lucide="shield" style="color: var(--primary-color);"></i>
+                        </div>
+                        <div class="courier-name">SafeRoute</div>
+                        <div class="courier-type">Standard Ground • Rating: 4.2/5</div>
+                        <div class="courier-price">₹65</div>
+                        <div class="courier-eta">Delivery: 3-4 Days</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="SafeRoute" style="width: 100%; justify-content: center;">Book Now</button>
+                    </div>
+
+                    <!-- QuickShip -->
+                    <div class="courier-card cheapest" data-price="55" data-eta="5">
+                        <div class="courier-logo">
+                            <i data-lucide="truck" style="color: var(--success);"></i>
+                        </div>
+                        <div class="courier-name">QuickShip</div>
+                        <div class="courier-type">Economic Surface • Rating: 4.0/5</div>
+                        <div class="courier-price">₹55</div>
+                        <div class="courier-eta">Delivery: 4-5 Days</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="QuickShip" style="width: 100%; justify-content: center;">Book Now</button>
+                    </div>
+
+                    <!-- IndiaPost Speed -->
+                    <div class="courier-card cheapest" data-price="45" data-eta="4">
+                        <div class="courier-logo">
+                            <i data-lucide="mail" style="color: #e74c3c;"></i>
+                        </div>
+                        <div class="courier-name">IndiaPost Speed</div>
+                        <div class="courier-type">National Surface • Rating: 4.1/5</div>
+                        <div class="courier-price">₹45</div>
+                        <div class="courier-eta">Delivery: 3-5 Days</div>
+                        <button class="btn btn-primary book-courier-btn" data-courier="IndiaPost Speed" style="width: 100%; justify-content: center;">Book Now</button>
                     </div>
                 </div>
             </div>
 
-            <!-- Records Section -->
-            <div id="section-records" class="dashboard-section" style="display: none;">
+            <!-- Tracking Section -->
+            <div id="section-tracking" class="dashboard-section" style="display: none;">
                 <div class="dashboard-header">
-                    <h1>Archival Records</h1>
-                    <p>All authenticated documents found by our researchers.</p>
+                    <h1>Shipment Tracking Dashboard</h1>
+                    <p>Monitor your active shipments across all courier partners in a single unified view.</p>
                 </div>
-                <div class="records-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem;">
 
-                    <div class="card" style="padding: 1.5rem; text-align: center; align-items: center;">
-                        <div
-                            style="width: 100%; height: 120px; background: var(--bg-secondary); border-radius: 10px; margin-bottom: 1rem; overflow: hidden;">
-                            <img src="https://familylocket.com/wp-content/uploads/2023/07/Marriage-records-part-4.png" 
-                                 alt="Marriage Record" style="width: 100%; height: 100%; object-fit: cover;">
-                        </div>
-                        <h4>Marriage Record</h4>
-                        <p style="font-size: 0.85rem;">John & Mary (1845)</p>
-                        <div
-                            style="display: flex; gap: 0.75rem; margin-top: 1rem; justify-content: center; flex-wrap: wrap;">
-                            <a href="#" class="record-action-link"
-                                style="color: var(--secondary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="download" style="width:14px;"></i> Download</a>
-                            <a href="#" class="record-action-link record-share-link"
-                                style="color: var(--primary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="share-2" style="width:14px;"></i> Share</a>
+                <div class="grid-2" style="display: grid; gap: 2rem; grid-template-columns: 1fr 1fr; align-items: start;">
+                    <!-- Active Shipments List -->
+                    <div class="card" style="padding: 2rem; align-items: stretch; text-align: left;">
+                        <h3 style="margin-bottom: 1.5rem; text-align: left;">Active Shipments</h3>
+                        <div class="tracking-list">
+                            <div class="tracking-item-row active-selection" data-awb="SS987654321IN">
+                                <div>
+                                    <h4 style="margin: 0; text-align: left;">SS987654321IN</h4>
+                                    <p style="font-size: 0.85rem; margin: 0;">Dest: Mumbai • Courier: Delhivery</p>
+                                </div>
+                                <span class="tracking-badge-dash in-transit">In Transit</span>
+                            </div>
+
+                            <div class="tracking-item-row" data-awb="SS123456789IN">
+                                <div>
+                                    <h4 style="margin: 0; text-align: left;">SS123456789IN</h4>
+                                    <p style="font-size: 0.85rem; margin: 0;">Dest: Delhi • Courier: QuickShip</p>
+                                </div>
+                                <span class="tracking-badge-dash delivered">Delivered</span>
+                            </div>
+
+                            <div class="tracking-item-row" data-awb="SS246813579IN">
+                                <div>
+                                    <h4 style="margin: 0; text-align: left;">SS246813579IN</h4>
+                                    <p style="font-size: 0.85rem; margin: 0;">Dest: Bangalore • Courier: ExpressGo</p>
+                                </div>
+                                <span class="tracking-badge-dash out-for-delivery">Out for Delivery</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="card" style="padding: 1.5rem; text-align: center; align-items: center;">
-                        <div
-                            style="width: 100%; height: 120px; background: var(--bg-secondary); border-radius: 10px; margin-bottom: 1rem; overflow: hidden;">
-                            <img src="https://familytreemagazine.com/wp-content/uploads/2017/08/local-death-record.jpg" 
-                                 alt="Death Certificate" style="width: 100%; height: 100%; object-fit: cover;">
+                    <!-- Dynamic Detailed Timeline Box -->
+                    <div class="card" style="padding: 2.5rem; align-items: stretch; text-align: left; position: sticky; top: 100px;">
+                        <h3 style="border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; color: var(--primary-color); display: flex; justify-content: space-between; align-items: center;">
+                            <span>Tracking Details</span>
+                            <span style="font-size: 0.85rem; color: var(--text-secondary);" id="selected-awb-title">SS987654321IN</span>
+                        </h3>
+                        
+                        <div class="status-header" style="margin-top: 1.5rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <span style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-secondary); font-weight: 600; display: block;">Current Status</span>
+                                <strong id="dash-tracking-status" style="font-size: 1.2rem; color: var(--primary-color);">In Transit</strong>
+                            </div>
+                            <span class="tracking-badge-dash in-transit" id="dash-tracking-badge">In Transit</span>
                         </div>
-                        <h4>Death Certificate</h4>
-                        <p style="font-size: 0.85rem;">Anna Brown (1902)</p>
-                        <div
-                            style="display: flex; gap: 0.75rem; margin-top: 1rem; justify-content: center; flex-wrap: wrap;">
-                            <a href="#" class="record-action-link"
-                                style="color: var(--secondary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="download" style="width:14px;"></i> Download</a>
-                            <a href="#" class="record-action-link record-share-link"
-                                style="color: var(--primary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="share-2" style="width:14px;"></i> Share</a>
-                        </div>
-                    </div>
 
-                    <div class="card" style="padding: 1.5rem; text-align: center; align-items: center;">
-                        <div
-                            style="width: 100%; height: 120px; background: var(--bg-secondary); border-radius: 10px; margin-bottom: 1rem; overflow: hidden;">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIzIxYIYMJUvV08s1BgjIcRMgaOo_6c6nenQ&s" 
-                                 alt="Immigration Record" style="width: 100%; height: 100%; object-fit: cover;">
+                        <!-- Timeline details -->
+                        <div class="timeline" id="dash-timeline-container" style="padding-left: 1.5rem; position: relative;">
+                            <!-- Will be updated dynamically by JS -->
                         </div>
-                        <h4>Immigration Record</h4>
-                        <p style="font-size: 0.85rem;">Ellis Island (1890)</p>
-                        <div
-                            style="display: flex; gap: 0.75rem; margin-top: 1rem; justify-content: center; flex-wrap: wrap;">
-                            <a href="#" class="record-action-link"
-                                style="color: var(--secondary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="download" style="width:14px;"></i> Download</a>
-                            <a href="#" class="record-action-link record-share-link"
-                                style="color: var(--primary-color); font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 0.3rem;"><i
-                                    data-lucide="share-2" style="width:14px;"></i> Share</a>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Research Requests Section -->
-            <div id="section-requests" class="dashboard-section" style="display: none;">
-                <div class="dashboard-header">
-                    <h1>Research Requests</h1>
-                    <p>Track the status of your active research inquiries.</p>
-                </div>
-                <div class="card" style="padding: 2rem;">
-                    <div style="width: 100%; overflow-x: auto;">
-                        <table class="dashboard-table" style="width: 100%; border-collapse: collapse;">
-                            <thead>
-                                <tr style="border-bottom: 2px solid var(--border-color);">
-                                    <th style="padding: 1rem; text-align: left;">Request ID</th>
-                                    <th style="padding: 1rem; text-align: left;">Subject</th>
-                                    <th style="padding: 1rem; text-align: left;">Status</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr style="border-bottom: 1px solid var(--border-color);">
-                                    <td style="padding: 1rem;">#REQ-882</td>
-                                    <td style="padding: 1rem;">Norfolk Parish Records</td>
-                                    <td style="padding: 1rem;"><span
-                                            style="background: rgba(46, 204, 113, 0.1); color: var(--success); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem;">Completed</span>
-                                    </td>
-                                </tr>
-                                <tr style="border-bottom: 1px solid var(--border-color);">
-                                    <td style="padding: 1rem;">#REQ-901</td>
-                                    <td style="padding: 1rem;">WWI Military Archives</td>
-                                    <td style="padding: 1rem;"><span
-                                            style="background: rgba(243, 156, 18, 0.1); color: var(--warning); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem;">In
-                                            Progress</span></td>
-                                </tr>
-                            </tbody>
-                        </table>
                     </div>
                 </div>
             </div>
@@ -937,8 +1352,6 @@
         </main>
     </div>
 
-    <!-- Scripts -->
-    <script src="js/main.js"></script>
     <script>
         lucide.createIcons();
 
@@ -995,6 +1408,226 @@
                 overlay.classList.remove('show');
             }
         });
+
+        // ------------------ SHIPMENT ESTIMATOR ------------------
+        const weightInput = document.getElementById('shipment-weight');
+        const lengthInput = document.getElementById('shipment-length');
+        const widthInput = document.getElementById('shipment-width');
+        const heightInput = document.getElementById('shipment-height');
+
+        const estWeight = document.getElementById('estimator-weight');
+        const estVolumetric = document.getElementById('estimator-volumetric');
+        const estBillable = document.getElementById('estimator-billable');
+        const estCostRange = document.getElementById('estimated-cost-range');
+
+        function updateLiveEstimate() {
+            if (!weightInput) return;
+            const w = parseFloat(weightInput.value) || 0.1;
+            const l = parseFloat(lengthInput.value) || 1;
+            const wd = parseFloat(widthInput.value) || 1;
+            const h = parseFloat(heightInput.value) || 1;
+
+            const volumetric = (l * wd * h) / 5000;
+            const billable = Math.max(w, volumetric);
+
+            estWeight.textContent = `${w.toFixed(2)} kg`;
+            estVolumetric.textContent = `${volumetric.toFixed(2)} kg`;
+            estBillable.textContent = `${billable.toFixed(2)} kg`;
+
+            const minRate = Math.floor(50 + billable * 15);
+            const maxRate = Math.floor(80 + billable * 40);
+            estCostRange.textContent = `₹${minRate} - ₹${maxRate}`;
+        }
+
+        if (weightInput) {
+            [weightInput, lengthInput, widthInput, heightInput].forEach(inp => {
+                inp.addEventListener('input', updateLiveEstimate);
+            });
+            updateLiveEstimate();
+        }
+
+        // ------------------ FORM SUBMISSION ------------------
+        const shipmentForm = document.getElementById('create-shipment-form');
+        if (shipmentForm) {
+            shipmentForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const recName = document.getElementById('shipment-recipient-name').value;
+                const recCity = document.getElementById('shipment-city').value;
+                const weightVal = parseFloat(weightInput.value) || 1.0;
+
+                // Update price indicators in cards to match billable weight
+                const volumetric = (parseFloat(lengthInput.value) * parseFloat(widthInput.value) * parseFloat(heightInput.value)) / 5000;
+                const billable = Math.max(weightVal, volumetric);
+                
+                document.querySelectorAll('.courier-card').forEach(card => {
+                    const priceMultiplier = parseFloat(card.getAttribute('data-price')) / 95; // base price ratio
+                    const newPrice = Math.floor(65 + billable * 25 * priceMultiplier);
+                    card.querySelector('.courier-price').textContent = `₹${newPrice}`;
+                });
+
+                // Switch active tab programmatically
+                const rateSectionLink = document.querySelector('.sidebar-link[data-section="compare-rates"]');
+                if (rateSectionLink) {
+                    rateSectionLink.click();
+                }
+
+                alert(`Routing analysis complete! Displaying best courier options to ${recCity} for ${recName}.`);
+            });
+        }
+
+        // ------------------ COURIER FILTER ------------------
+        const filterAll = document.getElementById('filter-all');
+        const filterCheapest = document.getElementById('filter-cheapest');
+        const filterFastest = document.getElementById('filter-fastest');
+        const courierCards = document.querySelectorAll('.courier-card');
+
+        function setActiveFilter(btn) {
+            [filterAll, filterCheapest, filterFastest].forEach(b => {
+                if (b) {
+                    b.classList.remove('active-filter');
+                    b.style.background = 'transparent';
+                    b.style.border = '1px solid var(--border-color)';
+                    b.style.color = 'var(--text-secondary)';
+                }
+            });
+            btn.classList.add('active-filter');
+            btn.style.background = 'var(--primary-color)';
+            btn.style.color = '#fff';
+        }
+
+        if (filterAll) {
+            filterAll.addEventListener('click', () => {
+                setActiveFilter(filterAll);
+                courierCards.forEach(c => c.style.display = 'flex');
+            });
+            filterCheapest.addEventListener('click', () => {
+                setActiveFilter(filterCheapest);
+                courierCards.forEach(c => {
+                    if (c.classList.contains('cheapest') || c.classList.contains('best-value')) {
+                        c.style.display = 'flex';
+                    } else {
+                        c.style.display = 'none';
+                    }
+                });
+            });
+            filterFastest.addEventListener('click', () => {
+                setActiveFilter(filterFastest);
+                courierCards.forEach(c => {
+                    if (c.classList.contains('fastest') || c.classList.contains('best-value')) {
+                        c.style.display = 'flex';
+                    } else {
+                        c.style.display = 'none';
+                    }
+                });
+            });
+        }
+
+        // ------------------ BOOK COURIER ------------------
+        document.querySelectorAll('.book-courier-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const name = btn.getAttribute('data-courier');
+                alert(`Success! Booking request sent to ${name}. Shipping label generated and added to tracking list.`);
+                
+                // Add to tracking
+                const trackingSectionLink = document.querySelector('.sidebar-link[data-section="tracking"]');
+                if (trackingSectionLink) {
+                    trackingSectionLink.click();
+                }
+            });
+        });
+
+        // ------------------ TRACKING TIMELINES ------------------
+        const trackingRows = document.querySelectorAll('.tracking-item-row');
+        const selectedAwbTitle = document.getElementById('selected-awb-title');
+        const dashTrackingStatus = document.getElementById('dash-tracking-status');
+        const dashTrackingBadge = document.getElementById('dash-tracking-badge');
+        const dashTimelineContainer = document.getElementById('dash-timeline-container');
+
+        const timelineData = {
+            'SS987654321IN': {
+                status: 'In Transit',
+                badgeClass: 'in-transit',
+                steps: [
+                    { title: 'Order Confirmed', desc: 'Seller registered order.', time: '12 Aug 2026, 09:30 AM', completed: true },
+                    { title: 'Picked Up', desc: 'Received at sorting depot.', time: '12 Aug 2026, 04:15 PM', completed: true },
+                    { title: 'In Transit', desc: 'Arrived at hub facility in Boston, MA.', time: '13 Aug 2026, 02:40 AM', active: true },
+                    { title: 'Out for Delivery', desc: 'Pending final mile assignment.', time: 'Pending', pending: true },
+                    { title: 'Delivered', desc: 'Pending delivery confirmation.', time: 'Pending', pending: true }
+                ]
+            },
+            'SS123456789IN': {
+                status: 'Delivered',
+                badgeClass: 'delivered',
+                steps: [
+                    { title: 'Order Confirmed', desc: 'Seller registered order.', time: '10 Aug 2026, 11:00 AM', completed: true },
+                    { title: 'Picked Up', desc: 'Package picked up by QuickShip agent.', time: '10 Aug 2026, 03:00 PM', completed: true },
+                    { title: 'In Transit', desc: 'Dispatched to Delhi hub.', time: '11 Aug 2026, 08:30 AM', completed: true },
+                    { title: 'Out for Delivery', desc: 'Assigned to Delhi Hub partner.', time: '12 Aug 2026, 10:00 AM', completed: true },
+                    { title: 'Delivered', desc: 'Delivered to recipient with signature.', time: '12 Aug 2026, 02:15 PM', completed: true }
+                ]
+            },
+            'SS246813579IN': {
+                status: 'Out for Delivery',
+                badgeClass: 'out-for-delivery',
+                steps: [
+                    { title: 'Order Confirmed', desc: 'Registered order details.', time: '11 Aug 2026, 08:00 AM', completed: true },
+                    { title: 'Picked Up', desc: 'Dispatched from origin hub.', time: '11 Aug 2026, 02:00 PM', completed: true },
+                    { title: 'In Transit', desc: 'Arrived at local hub in Bangalore.', time: '13 Aug 2026, 05:00 AM', completed: true },
+                    { title: 'Out for Delivery', desc: 'Out with delivery associate John Doe.', time: '14 Aug 2026, 09:30 AM', active: true },
+                    { title: 'Delivered', desc: 'Delivery scan pending.', time: 'Pending', pending: true }
+                ]
+            }
+        };
+
+        function renderTimeline(awb) {
+            const data = timelineData[awb];
+            if (!data) return;
+
+            selectedAwbTitle.textContent = awb;
+            dashTrackingStatus.textContent = data.status;
+            
+            // Update badge classes
+            dashTrackingBadge.className = `tracking-badge-dash ${data.badgeClass}`;
+            dashTrackingBadge.textContent = data.status;
+
+            // Render steps
+            dashTimelineContainer.innerHTML = '';
+            data.steps.forEach(step => {
+                const item = document.createElement('div');
+                item.className = 'timeline-item';
+                if (step.completed) item.classList.add('completed');
+                if (step.active) item.classList.add('active');
+
+                // Style inline for perfect representation
+                item.style.position = 'relative';
+                item.style.marginBottom = '1.5rem';
+
+                item.innerHTML = `
+                    <div class="timeline-dot" style="left: -23px; top: 4px;"></div>
+                    <div class="timeline-content">
+                        <h4 style="font-size: 0.95rem; margin-bottom: 0.2rem; text-align: left !important; font-weight: 700;">${step.title}</h4>
+                        <p style="font-size: 0.85rem; margin: 0; text-align: left !important; color: var(--text-secondary);">${step.desc}</p>
+                        <span class="timeline-time" style="font-size: 0.75rem; color: var(--text-secondary); display: block; margin-top: 0.1rem; text-align: left !important;">${step.time}</span>
+                    </div>
+                `;
+                dashTimelineContainer.appendChild(item);
+            });
+        }
+
+        if (trackingRows.length > 0) {
+            trackingRows.forEach(row => {
+                row.addEventListener('click', () => {
+                    trackingRows.forEach(r => r.classList.remove('active-selection'));
+                    row.classList.add('active-selection');
+                    const awb = row.getAttribute('data-awb');
+                    renderTimeline(awb);
+                });
+            });
+
+            // Initial render
+            renderTimeline('SS987654321IN');
+        }
     </script>
 </body>
 
