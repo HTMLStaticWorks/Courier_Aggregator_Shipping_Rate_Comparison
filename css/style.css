@@ -11,7 +11,7 @@
     --bg-primary: #f8fafc;
     --bg-secondary: #f1f5f9;
     --card-bg: #ffffff;
-    --border-color: #ddd5c4;
+    --border-color: #e2e8f0;
 
     /* Theme Tokens */
     --header-bg: rgba(248, 250, 252, 0.97);
@@ -138,6 +138,44 @@ section {
     margin-left: auto;
     margin-right: auto;
     text-align: center;
+}
+
+/* Card with Top Flush Image (max 1px gap from card border) */
+.card.card-has-img {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.card.card-has-img .card-img-wrapper {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card.card-has-img .card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card.card-has-img .card-content {
+    padding: 1.5rem 1.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    width: 100%;
+    flex: 1;
+}
+
+.card.card-has-img .card-content .btn,
+.card.card-has-img .card-content button,
+.card.card-has-img .card-content a {
+    margin-top: auto !important;
 }
 
 /* Buttons (Step 5) */
@@ -348,7 +386,7 @@ header {
 /* Footer (Step 15) */
 footer {
     background: var(--bg-secondary);
-    padding: 40px 5% 30px;
+    padding: 50px 5% 30px;
     border-top: 1px solid var(--border-color);
 }
 
@@ -360,13 +398,13 @@ footer .container {
 
 @media (min-width: 1024px) {
     footer {
-        padding: 40px 2rem 30px;
+        padding: 50px 2rem 30px;
     }
 }
 
 @media (min-width: 1440px) {
     footer {
-        padding: 40px 4rem 30px;
+        padding: 50px 4rem 30px;
     }
 }
 
